@@ -13,6 +13,7 @@
 [https://muse.ai/](https://muse.ai/)  
 [https://ai.rakuten.co.jp/chat](https://ai.rakuten.co.jp/chat)  
 [https://chat.sakana.ai/](https://chat.sakana.ai/)  
+[https://ai.sakura.ad.jp/sakura-ai/ai-engine/](https://ai.sakura.ad.jp/sakura-ai/ai-engine/)  
 [https://suno.com/](https://suno.com/)  
 
 ## Cloud Infrastructure  

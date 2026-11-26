@@ -15,6 +15,7 @@
 [https://chat.sakana.ai/](https://chat.sakana.ai/)  
 [https://ai.sakura.ad.jp/sakura-ai/ai-engine/](https://ai.sakura.ad.jp/sakura-ai/ai-engine/)  
 [https://suno.com/](https://suno.com/)  
+[https://www.tripo3d.ai/](https://www.tripo3d.ai/)  
 
 ## Cloud Infrastructure  
 [https://www.cloudflare.com/](https://www.cloudflare.com/)  
